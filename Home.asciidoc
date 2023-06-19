@@ -1,0 +1,28 @@
+# X-FORCE
+
+¡Bienvenido a la Wiki de X-FORCE! En esta página, encontrarás información detallada sobre nuestro grupo, sus actividades y miembros.
+
+## Descripción
+
+X-FORCE es un equipo de Developers apasionados por el arte de la programación. Nuestro objetivo principal es fomentar el aprendizaje colaborativo, compartir conocimientos y promover el crecimiento profesional en el campo de la programación. 
+
+
+## Lenguaje de Programación empleados
+* Python
+* Java
+* JavaScript
+* CSS
+* HTML
+
+## Metodología de Trabajo
+En nuestro equipo se trabaja con Metodología Scrum, en ésta, semanalmente, se delega un Scrum Master el cuál es encargado de gestionar los trabajos y las actividades que debe realizar el equipo, a su vez vemos representadas las actividades en un tablero Kanban separados en "Sprint" y en Issues. Esta combinación nos permite trabajar de manera eficiente y mantener una alta colaboración y transparencia en nuestro equipo.
+
+
+## Integrantes del Equipo
+
+* Enzo Cruzate
+* Bruno Ojeda
+* Juan Villagran
+* Cristian Calzolari
+* Facundo Flores
+* Jeronimo Alvarez
